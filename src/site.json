@@ -1,0 +1,64 @@
+{
+  "url": "https://bibliorbit.gincol.com",
+  "owner": "Ginés Collado",
+  "contact": "soporte@gincol.com",
+  "updated": {
+    "es": "8 de diciembre de 2026",
+    "en": "8 December 2026",
+    "fr": "8 décembre 2026"
+  },
+  "languages": [
+    "es",
+    "en",
+    "fr"
+  ],
+  "routes": {
+    "home": {
+      "es": "/",
+      "en": "/en/",
+      "fr": "/fr/"
+    },
+    "privacy": {
+      "es": "/privacidad/",
+      "en": "/en/privacy/",
+      "fr": "/fr/confidentialite/"
+    },
+    "support": {
+      "es": "/soporte/",
+      "en": "/en/support/",
+      "fr": "/fr/assistance/"
+    }
+  },
+  "strings": {
+    "es": {
+      "skip": "Saltar al contenido",
+      "nav_label": "Secciones",
+      "language": "Idioma",
+      "nav_privacy": "Privacidad",
+      "nav_support": "Soporte",
+      "footer_note": "Hecho en España.",
+      "trademarks": "Apple, iPhone, iPad, Mac y App Store son marcas de Apple Inc.",
+      "foot_label": "Pie de página"
+    },
+    "en": {
+      "skip": "Skip to content",
+      "nav_label": "Sections",
+      "language": "Language",
+      "nav_privacy": "Privacy",
+      "nav_support": "Support",
+      "footer_note": "Made in Spain.",
+      "trademarks": "Apple, iPhone, iPad, Mac and App Store are trademarks of Apple Inc.",
+      "foot_label": "Footer"
+    },
+    "fr": {
+      "skip": "Aller au contenu",
+      "nav_label": "Sections",
+      "language": "Langue",
+      "nav_privacy": "Confidentialité",
+      "nav_support": "Assistance",
+      "footer_note": "Fait en Espagne.",
+      "trademarks": "Apple, iPhone, iPad, Mac et App Store sont des marques d’Apple Inc.",
+      "foot_label": "Pied de page"
+    }
+  }
+}

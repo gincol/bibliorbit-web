@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bibliorbit.gincol.com/sitemap.xml

@@ -1,0 +1,594 @@
+/* Bibliorbit's site: the amber archive of the app, its glass plates and their lit corners. */
+
+:root {
+  --night: #0b0805;
+  --night-deep: #050302;
+  --amber: #f0c27a;
+  --amber-strong: #ffcf86;
+  --amber-dim: rgb(240 194 122 / 0.28);
+  --amber-faint: rgb(240 194 122 / 0.12);
+  --ink: #f2e9d8;
+  --ink-soft: #c9b99c;
+  --glass: rgb(28 20 12 / 0.62);
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  --radius: 22px;
+  --page: min(1180px, 100% - 3rem);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--night-deep);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--sans);
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgb(214 150 62 / 0.34), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 85% 60%, rgb(160 102 38 / 0.12), transparent 70%),
+    linear-gradient(var(--night), var(--night-deep));
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Stars: small lights at three depths, still for whoever asks for less motion. */
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.2px 1.2px at 12% 18%, rgb(255 226 170 / 0.9), transparent 60%),
+    radial-gradient(1px 1px at 72% 12%, rgb(255 236 200 / 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 38% 64%, rgb(255 214 150 / 0.7), transparent 60%),
+    radial-gradient(1px 1px at 88% 78%, rgb(255 236 200 / 0.7), transparent 60%),
+    radial-gradient(1.3px 1.3px at 56% 38%, rgb(255 220 160 / 0.6), transparent 60%),
+    radial-gradient(1px 1px at 22% 86%, rgb(255 236 200 / 0.6), transparent 60%);
+  background-size: 340px 340px, 420px 420px, 520px 520px, 610px 610px, 290px 290px, 470px 470px;
+  opacity: 0.75;
+  animation: twinkle 7s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 0.85;
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--amber);
+  text-decoration-color: var(--amber-dim);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--amber-strong);
+  text-decoration-color: currentcolor;
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber-strong);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--night);
+  border: 1px solid var(--amber);
+  border-radius: 999px;
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+/* The bar: the app's letter-spaced name, the sections and the languages. */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.85rem max(1.5rem, (100% - 1180px) / 2);
+  background: rgb(11 8 5 / 0.72);
+  border-bottom: 1px solid var(--amber-faint);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+}
+
+.wordmark {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-right: auto;
+  color: var(--amber);
+  font: 500 0.95rem/1 var(--mono);
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.wordmark img {
+  border-radius: 7px;
+  box-shadow: 0 0 18px rgb(240 194 122 / 0.35);
+}
+
+.sections,
+.languages {
+  display: flex;
+  gap: 1.1rem;
+  font: 500 0.78rem/1 var(--mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.sections a,
+.languages a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: 0.35rem 0;
+}
+
+.sections a:hover,
+.languages a:hover,
+.sections a[aria-current],
+.languages a[aria-current] {
+  color: var(--amber);
+}
+
+.languages {
+  gap: 0.6rem;
+  padding-left: 1.1rem;
+  border-left: 1px solid var(--amber-faint);
+}
+
+main {
+  width: var(--page);
+  margin: 0 auto;
+}
+
+.label,
+.eyebrow,
+.meta {
+  margin: 0 0 1rem;
+  color: var(--amber);
+  font: 500 0.78rem/1.4 var(--mono);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+}
+
+h3 {
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0 0 1rem;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+
+/* The hero: the name of what it does, and the stage beneath it. */
+.hero {
+  padding: clamp(4rem, 11vh, 8rem) 0 3rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8.4vw, 6.4rem);
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+  background: linear-gradient(180deg, #fff6e4 10%, #f3cd8c 55%, #c98a3a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lead {
+  max-width: 36rem;
+  margin: 1.5rem auto 2.2rem;
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  color: var(--ink);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem 1.8rem;
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  color: #2a1a06;
+  font: 600 0.95rem/1 var(--sans);
+  background: linear-gradient(180deg, #ffd99a, #e3a752);
+  box-shadow:
+    0 0 0 1px rgb(255 220 160 / 0.5) inset,
+    0 10px 40px rgb(240 170 80 / 0.35);
+}
+
+.quiet {
+  font: 500 0.85rem/1 var(--mono);
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.hero-shot {
+  position: relative;
+  margin: clamp(3rem, 8vh, 5rem) auto 0;
+  max-width: 1080px;
+  perspective: 1600px;
+}
+
+.hero-shot::before {
+  content: "";
+  position: absolute;
+  inset: 8% 6% -6%;
+  z-index: -1;
+  background: radial-gradient(closest-side, rgb(240 170 80 / 0.45), transparent);
+  filter: blur(40px);
+}
+
+.hero-shot img,
+.shot img {
+  border-radius: var(--radius);
+  border: 1px solid var(--amber-dim);
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.6),
+    0 40px 120px rgb(0 0 0 / 0.65),
+    0 0 60px rgb(240 170 80 / 0.12);
+}
+
+.hero-shot img {
+  transform: rotateX(10deg);
+  transform-origin: 50% 100%;
+}
+
+/* Features: words beside a picture, alternating sides. */
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  padding: clamp(4rem, 12vh, 7.5rem) 0;
+  border-top: 1px solid var(--amber-faint);
+}
+
+.feature .text {
+  max-width: 30rem;
+}
+
+.feature.flip .text {
+  order: 2;
+}
+
+.shot {
+  margin: 0;
+  justify-self: center;
+}
+
+.shot.phone {
+  width: min(300px, 100%);
+}
+
+.shot.phone img {
+  border-radius: 34px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chips li {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--amber-dim);
+  border-radius: 999px;
+  color: var(--ink);
+  font: 500 0.78rem/1 var(--mono);
+  letter-spacing: 0.06em;
+  background: var(--amber-faint);
+}
+
+/* The formations: a strip that slides sideways, as the stage's panes do. */
+.gallery {
+  padding: clamp(4rem, 12vh, 7.5rem) 0;
+  border-top: 1px solid var(--amber-faint);
+  text-align: center;
+}
+
+.gallery .sub {
+  max-width: 40rem;
+  margin: 0 auto 2.5rem;
+}
+
+.strip {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(170px, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0 0 1rem;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--amber-dim) transparent;
+}
+
+.strip li {
+  scroll-snap-align: center;
+}
+
+.strip img {
+  border-radius: 18px;
+  border: 1px solid rgb(150 200 255 / 0.25);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.55);
+}
+
+.strip span {
+  display: block;
+  margin-top: 0.8rem;
+  color: var(--ink-soft);
+  font: 500 0.75rem/1 var(--mono);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+/* Glass plates with the lit corners of the stage's panes. */
+.card,
+.doc {
+  background:
+    linear-gradient(var(--amber), var(--amber)) top left / 18px 1.5px no-repeat,
+    linear-gradient(var(--amber), var(--amber)) top left / 1.5px 18px no-repeat,
+    linear-gradient(var(--amber), var(--amber)) top right / 18px 1.5px no-repeat,
+    linear-gradient(var(--amber), var(--amber)) top right / 1.5px 18px no-repeat,
+    linear-gradient(var(--amber), var(--amber)) bottom left / 18px 1.5px no-repeat,
+    linear-gradient(var(--amber), var(--amber)) bottom left / 1.5px 18px no-repeat,
+    linear-gradient(var(--amber), var(--amber)) bottom right / 18px 1.5px no-repeat,
+    linear-gradient(var(--amber), var(--amber)) bottom right / 1.5px 18px no-repeat,
+    var(--glass);
+  border: 1px solid var(--amber-faint);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.promise {
+  padding: clamp(4rem, 12vh, 7.5rem) 0;
+  border-top: 1px solid var(--amber-faint);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  margin: 2.5rem 0 2rem;
+}
+
+.card {
+  padding: 1.8rem 1.6rem 1.2rem;
+}
+
+.card h3 {
+  color: var(--amber);
+}
+
+.more {
+  font: 500 0.85rem/1.4 var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.more a {
+  text-decoration: none;
+}
+
+.closing {
+  padding: clamp(4rem, 12vh, 7rem) 0 clamp(5rem, 14vh, 8rem);
+  border-top: 1px solid var(--amber-faint);
+  text-align: center;
+}
+
+/* Privacy and support: one plate to read, at a comfortable measure. */
+.doc {
+  max-width: 780px;
+  margin: clamp(2.5rem, 8vh, 5rem) auto clamp(4rem, 10vh, 6rem);
+  padding: clamp(1.8rem, 5vw, 3.2rem);
+}
+
+.doc h1 {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+}
+
+.doc h2 {
+  margin-top: 2.6rem;
+  color: var(--amber);
+  font: 500 0.8rem/1.4 var(--mono);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.doc p,
+.doc li {
+  color: var(--ink);
+}
+
+.doc ul {
+  padding-left: 1.2rem;
+}
+
+.doc li {
+  margin-bottom: 0.4rem;
+}
+
+.doc .meta {
+  color: var(--ink-soft);
+  letter-spacing: 0.14em;
+}
+
+.summary {
+  margin: 1.8rem 0;
+  padding: 1.1rem 1.3rem;
+  border-left: 2px solid var(--amber);
+  background: var(--amber-faint);
+  border-radius: 0 12px 12px 0;
+  font-size: 1.08rem;
+}
+
+details {
+  border-top: 1px solid var(--amber-faint);
+  padding: 1rem 0;
+}
+
+details:last-of-type {
+  border-bottom: 1px solid var(--amber-faint);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::before {
+  content: "+";
+  display: inline-block;
+  width: 1.4rem;
+  color: var(--amber);
+  font-family: var(--mono);
+}
+
+details[open] summary::before {
+  content: "–";
+}
+
+details p {
+  margin: 0.8rem 0 0 1.4rem;
+}
+
+.foot {
+  width: var(--page);
+  margin: 0 auto;
+  padding: 2.5rem 0 3rem;
+  border-top: 1px solid var(--amber-faint);
+  text-align: center;
+}
+
+.foot p {
+  margin: 0.4rem 0;
+  font-size: 0.85rem;
+}
+
+.foot .fine {
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+
+.foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem 1.6rem;
+  margin-bottom: 1.2rem;
+  font: 500 0.78rem/1.4 var(--mono);
+  letter-spacing: 0.14em;
+}
+
+.foot-links a {
+  text-decoration: none;
+}
+
+@media (max-width: 860px) {
+  .feature,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .feature.flip .text {
+    order: 0;
+  }
+
+  .feature .text {
+    max-width: none;
+  }
+
+  .bar {
+    gap: 1rem;
+  }
+
+  .wordmark span {
+    letter-spacing: 0.3em;
+  }
+}
+
+@media (max-width: 560px) {
+  .wordmark span {
+    display: none;
+  }
+
+  .hero-shot img {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .sky {
+    animation: none;
+  }
+}
