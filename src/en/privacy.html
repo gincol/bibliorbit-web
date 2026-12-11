@@ -16,13 +16,18 @@ description: What data Bibliorbit handles and what it doesn't: your documents an
   <p>Bibliorbit reads the documents you give it, those you pick with the system's file picker and those you share with the app, so that it can search them and show them to you. Extracting their text, recognising the text of photos and scans and working out their meaning for search all happen on your device, with models included in the app.</p>
   <p>The index and what the app keeps about your documents (reading state, where you left off, conversations) live in the app's storage on your device. We receive none of it.</p>
   <p>If a document is in iCloud Drive or another file service and isn't downloaded, the app asks the system to download it so it can be read, and then frees the space. The system does that download with your account for that service.</p>
+  <p>If you scan a paper with the camera, the image is processed on your device and saved as a PDF in the folder you choose (at first, Bibliorbit's folder in Files). Audio and video recordings you add are transcribed on your device, with Apple's speech recognition; the first time, the system may download that language's speech model from Apple, without sending your recordings.</p>
+
+  <h2>Microphone and camera</h2>
+  <p>Bibliorbit uses the microphone only while you search by speaking: your voice is recognised on your device, with Apple's dictation, it never leaves the device and is not recorded, and what is recognised is typed into the search. The camera, only when you scan a paper. The system asks for your permission the first time, and you can withdraw it whenever you like in your device's privacy settings (Privacy &amp; Security › Microphone or Camera).</p>
 
   <h2>Questions to an AI model</h2>
   <p>Asking your documents questions is optional. If you set up a provider (OpenAI, Anthropic, Google, OpenRouter or another compatible server), Bibliorbit sends it, straight from your device and once you agree, your question together with what the model asks of your library to answer it: the names and details of your documents (dates, authors, places), passages of their text and, if you refer to them, parts of your earlier conversations. That provider handles them under its own terms and privacy policy. We see and receive nothing.</p>
   <p>If you use a model running on your own computer, such as Ollama or LM Studio, the data goes to that computer. If you use Apple's on-device model, nothing leaves the device.</p>
+  <p>Conversations are kept on your device only: 90 days after the last question, unless you choose another period (30 days, a year or always) or mark one to keep, and you can delete them whenever you like. You can stop sending data to a provider at any time: remove it in Bibliorbit, its key is deleted and, if you add it again, you are asked for your consent again. What you already sent stays with the provider under its terms.</p>
 
   <h2>Access keys</h2>
-  <p>Your provider's API key is kept in your device's keychain, on that device only, and is only ever sent to that provider.</p>
+  <p>Your provider's API key is kept in your device's keychain, on that device only, and is only ever sent to that provider. Like everything kept in the keychain, the system keeps it even if you delete the app: to delete it, remove the provider in Bibliorbit before deleting the app.</p>
 
   <h2>Purchases</h2>
   <p>In-app purchases are handled by Apple. We receive neither your payment details nor your identity.</p>
@@ -44,7 +49,7 @@ description: What data Bibliorbit handles and what it doesn't: your documents an
   <p>This website uses no cookies, no analytics and no third-party resources. It is hosted on GitHub Pages, which may log your IP address for security, as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
 
   <h2>Your rights</h2>
-  <p>Apart from the e-mails you send us, we process no personal data about you: what the app keeps is on your device and goes when you delete the app. You can ask us to show, correct or erase your e-mails by writing to <a href="mailto:{{contact}}">{{contact}}</a>, and complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es">aepd.es</a>).</p>
+  <p>Apart from the e-mails you send us, we process no personal data about you: what the app keeps is on your device and goes when you delete the app, except your provider's key (see “Access keys”). Backups you make of your device, in iCloud or on your computer, include what the app keeps, as they do for other apps; you manage those backups. You can ask us to show, correct or erase your e-mails by writing to <a href="mailto:{{contact}}">{{contact}}</a>, and complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es">aepd.es</a>).</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, we will publish the new version here with its date.</p>
