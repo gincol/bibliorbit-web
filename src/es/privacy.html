@@ -7,22 +7,31 @@ description: Qué datos trata Bibliorbit y cuáles no: tus documentos y su índi
   <h1>Política de privacidad</h1>
   <p class="meta">Última actualización: {{updated}}</p>
 
-  <p class="summary">En pocas palabras: Bibliorbit no tiene servidores ni cuentas, y no recogemos datos tuyos. Tus documentos y su índice se quedan en tu dispositivo. Solo si decides preguntar a un modelo de IA de un proveedor, la app le envía lo necesario para responder, directamente desde tu dispositivo y después de que lo aceptes.</p>
+  <p class="summary">En pocas palabras: Bibliorbit no tiene servidores ni cuentas, y no recogemos datos tuyos. Tus documentos y su índice se quedan en tu dispositivo; por dónde vas leyendo pasa a tus otros aparatos a través de tu propio iCloud, sin pasar por nosotros. Solo si decides preguntar a un modelo de IA de un proveedor, la app le envía lo necesario para responder, directamente desde tu dispositivo y después de que lo aceptes.</p>
 
   <h2>Quién es el responsable</h2>
   <p>Bibliorbit lo desarrolla {{owner}}, en España. Para cualquier cuestión sobre privacidad, escribe a <a href="mailto:{{contact}}">{{contact}}</a>.</p>
 
   <h2>Tus documentos</h2>
   <p>Bibliorbit lee los documentos que tú le das, los que eliges con el selector de archivos del sistema y los que compartes con la app, para poder buscarlos y mostrártelos. Extraer su texto, reconocer el texto de fotos y escaneos y calcular su significado para la búsqueda se hace en tu dispositivo, con modelos incluidos en la app.</p>
-  <p>El índice y lo que la app guarda sobre tus documentos (estado de lectura, dónde lo dejaste, conversaciones) está en el almacenamiento de la app, en tu dispositivo. Nosotros no recibimos nada de ello.</p>
+  <p>El índice y lo que la app guarda sobre tus documentos (estado de lectura, dónde lo dejaste, conversaciones) está en el almacenamiento de la app, en tu dispositivo; el estado de lectura y dónde lo dejaste se guardan además en tu iCloud (ver «Tu lectura en tus otros aparatos»). Nosotros no recibimos nada de ello.</p>
   <p>Si un documento está en iCloud Drive o en otro servicio de archivos y no está descargado, la app pide al sistema que lo descargue para leerlo y después libera el espacio. Esa descarga la hace el sistema con tu cuenta de ese servicio.</p>
+  <p>Si escaneas un papel con la cámara, la imagen se procesa en tu dispositivo y se guarda como PDF en la carpeta que elijas (de entrada, la carpeta de Bibliorbit en Archivos). Las grabaciones de audio y vídeo que añades se transcriben en tu dispositivo, con el reconocimiento de voz de Apple; la primera vez, el sistema puede descargar de Apple el modelo de voz de ese idioma, sin enviar tus grabaciones.</p>
+
+  <h2>Tu lectura en tus otros aparatos</h2>
+  <p>Si tienes iniciada la sesión de iCloud, Bibliorbit guarda en tu base de datos privada de iCloud, con CloudKit de Apple, por dónde vas en cada documento: la página y cuántas tiene, si lo marcaste como leyendo, para leer o leído, y cuándo lo abriste y cuándo cambió. Así tus otros iPhone, iPad y Mac siguen donde lo dejaste. Cada documento va identificado por una huella calculada a partir de su contenido, no por su nombre, y nunca se envían el documento, su nombre ni su texto.</p>
+  <p>Esos datos están en tu cuenta de iCloud y los guarda Apple según sus condiciones; nosotros no podemos leerlos. Puedes desactivar iCloud para Bibliorbit en los ajustes de iCloud de tu dispositivo, y borrar lo que ya guardó desde la gestión del almacenamiento de iCloud. Si lo borras, Bibliorbit no lo vuelve a subir: solo guarda lo que leas a partir de entonces, mientras iCloud siga activado para la app.</p>
+
+  <h2>Micrófono y cámara</h2>
+  <p>Bibliorbit usa el micrófono solo mientras buscas hablando: tu voz se reconoce en tu dispositivo, con el dictado de Apple, no sale de él ni se graba, y lo reconocido se escribe en el buscador. La cámara, solo cuando escaneas un papel. El sistema te pide permiso la primera vez, y puedes retirarlo cuando quieras en los ajustes de privacidad de tu dispositivo (Privacidad y seguridad › Micrófono o Cámara).</p>
 
   <h2>Preguntas a un modelo de IA</h2>
   <p>Preguntar a tus documentos es opcional. Si configuras un proveedor (OpenAI, Anthropic, Google, OpenRouter u otro servidor compatible), Bibliorbit le envía, directamente desde tu dispositivo y después de que lo aceptes, tu pregunta junto con lo que el modelo pida de tu biblioteca para contestarla: los nombres y datos de tus documentos (fechas, autores, lugares), pasajes de su texto y, si te refieres a ellas, partes de tus conversaciones anteriores. Ese proveedor los trata según sus propias condiciones y su política de privacidad. Nosotros no vemos ni recibimos nada.</p>
   <p>Si usas un modelo que funciona en tu propio ordenador, como Ollama o LM Studio, los datos van a ese ordenador. Si usas el modelo de Apple en el dispositivo, nada sale de él.</p>
+  <p>Las conversaciones se guardan solo en tu dispositivo: 90 días desde la última pregunta, salvo que elijas otro plazo (30 días, un año o siempre) o marques una para que no se borre, y puedes borrarlas cuando quieras. Puedes dejar de enviar datos a un proveedor en cualquier momento: quítalo en Bibliorbit, se borra su clave y, si vuelves a añadirlo, se te pide de nuevo el consentimiento. Lo que ya le enviaste lo conserva el proveedor según sus condiciones.</p>
 
   <h2>Claves de acceso</h2>
-  <p>La clave de API de tu proveedor se guarda en el llavero de tu dispositivo, solo en ese dispositivo, y solo se envía a ese proveedor.</p>
+  <p>La clave de API de tu proveedor se guarda en el llavero de tu dispositivo, solo en ese dispositivo, y solo se envía a ese proveedor. Como todo lo que se guarda en el llavero, el sistema la conserva aunque borres la app: para borrarla, quita el proveedor en Bibliorbit antes de borrar la app.</p>
 
   <h2>Compras</h2>
   <p>Las compras dentro de la app las gestiona Apple. No recibimos tus datos de pago ni tu identidad.</p>
@@ -38,13 +47,13 @@ description: Qué datos trata Bibliorbit y cuáles no: tus documentos y su índi
   </ul>
 
   <h2>Si nos escribes</h2>
-  <p>Los correos a <a href="mailto:{{contact}}">{{contact}}</a> pasan por nuestro servicio de reenvío (ImprovMX) y llegan a nuestro buzón de Gmail (Google). Usamos tu dirección y lo que nos cuentes solo para contestarte, y lo borramos cuando ya no hace falta.</p>
+  <p>Los correos a <a href="mailto:{{contact}}">{{contact}}</a> pasan por nuestro servicio de reenvío (ImprovMX) y llegan a nuestro buzón de Gmail (Google); nuestras respuestas salen a través de nuestro servicio de envío (Brevo). Usamos tu dirección y lo que nos cuentes solo para contestarte, y lo borramos cuando ya no hace falta.</p>
 
   <h2>Esta web</h2>
   <p>Esta web no usa cookies, analítica ni recursos de terceros. Está alojada en GitHub Pages, que puede registrar tu dirección IP por seguridad, según la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>.</p>
 
   <h2>Tus derechos</h2>
-  <p>Aparte de los correos que nos envíes, no tratamos datos personales tuyos: lo que la app guarda está en tu dispositivo y se borra al borrar la app. Puedes pedirnos ver, corregir o borrar tus correos escribiendo a <a href="mailto:{{contact}}">{{contact}}</a>, y reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
+  <p>Aparte de los correos que nos envíes, no tratamos datos personales tuyos: lo que la app guarda está en tu dispositivo y se borra al borrar la app, salvo la clave de tu proveedor (ver «Claves de acceso») y tu lectura en iCloud, que sigue en tu cuenta hasta que la borres (ver «Tu lectura en tus otros aparatos»). Las copias de seguridad que hagas de tu dispositivo, en iCloud o en tu ordenador, incluyen lo que guarda la app, como lo de las demás apps; esas copias las gestionas tú. Puedes pedirnos ver, corregir o borrar tus correos escribiendo a <a href="mailto:{{contact}}">{{contact}}</a>, y reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
 
   <h2>Cambios</h2>
   <p>Si esta política cambia, publicaremos aquí la nueva versión con su fecha.</p>
