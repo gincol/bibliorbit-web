@@ -1,13 +1,13 @@
 <!--
 title: Política de privacidad · Bibliorbit
-description: Qué datos trata Bibliorbit y cuáles no: tus documentos y su índice se quedan en tu dispositivo.
+description: Cómo gestiona Bibliorbit tus documentos y qué recibe un proveedor de IA cuando lo autorizas.
 -->
 <article class="doc">
   <p class="label">Privacidad</p>
   <h1>Política de privacidad</h1>
   <p class="meta">Última actualización: {{updated}}</p>
 
-  <p class="summary">En pocas palabras: Bibliorbit no tiene servidores ni cuentas, y no recogemos datos tuyos. Tus documentos y su índice se quedan en tu dispositivo; por dónde vas leyendo y lo que configuras del chat pasan a tus otros aparatos a través de tu propio iCloud, sin pasar por nosotros. Solo si decides preguntar a un modelo de IA de un proveedor, la app le envía lo necesario para responder, directamente desde tu dispositivo y después de que lo aceptes.</p>
+  <p class="summary"><strong>Bibliorbit mantiene tus documentos y su índice en tu dispositivo, salvo el contenido que tú decidas enviar a un proveedor de IA para el chat o un resumen.</strong> Bibliorbit no tiene servidores ni cuentas propias. No recogemos datos tuyos. La lectura, el índice y la búsqueda se hacen en tu dispositivo. Tu posición de lectura y la configuración del chat pueden sincronizarse mediante tu iCloud. Tú decides si envías contenido a un proveedor de IA para preguntar o resumir.</p>
 
   <h2>Quién es el responsable</h2>
   <p>Bibliorbit lo desarrolla {{owner}}, en España. Para cualquier cuestión sobre privacidad, escribe a <a href="mailto:{{contact}}">{{contact}}</a>.</p>
@@ -24,6 +24,10 @@ description: Qué datos trata Bibliorbit y cuáles no: tus documentos y su índi
 
   <h2>Micrófono y cámara</h2>
   <p>Bibliorbit usa el micrófono solo mientras buscas hablando: tu voz se reconoce en tu dispositivo, con el dictado de Apple, no sale de él ni se graba, y lo reconocido se escribe en el buscador. La cámara, solo cuando escaneas un papel. El sistema te pide permiso la primera vez, y puedes retirarlo cuando quieras en los ajustes de privacidad de tu dispositivo (Privacidad y seguridad › Micrófono o Cámara).</p>
+
+  <h2>Resúmenes de documentos</h2>
+  <p>Con el modelo de Apple, el resumen se genera en tu dispositivo. Con Pro también puedes elegir un proveedor. Al seleccionarlo, Bibliorbit consulta su lista de modelos sin enviar el documento. Solo al pulsar <strong>Enviar y resumir</strong> se envían a ese proveedor el texto completo que la app ha extraído del documento, incluida la transcripción si la hay, y los resúmenes intermedios que hagan falta. Se aplican las condiciones del proveedor y puede haber costes.</p>
+  <p>Los bloques terminados se guardan en este dispositivo para poder reanudar el trabajo y se excluyen de la copia de seguridad. Al guardar el resumen o descartar la generación, se elimina ese progreso. El archivo Markdown que guardes se puede sincronizar si está en una carpeta en la nube.</p>
 
   <h2>Preguntas a un modelo de IA</h2>
   <p>Preguntar a tus documentos es opcional. Si configuras un proveedor (OpenAI, Anthropic, Google, OpenRouter u otro servidor compatible), Bibliorbit le envía, directamente desde tu dispositivo y después de que lo aceptes, tu pregunta junto con lo que el modelo pida de tu biblioteca para contestarla: los nombres y datos de tus documentos (fechas, autores, lugares), pasajes de su texto y, si te refieres a ellas, partes de tus conversaciones anteriores. Ese proveedor los trata según sus propias condiciones y su política de privacidad. Nosotros no vemos ni recibimos nada.</p>
