@@ -1,6 +1,6 @@
 # bibliorbit-web
 
-The public site of Bibliorbit, <https://bibliorbit.gincol.com>: home, privacy policy and support,
+The public site of BibliOrbit, <https://bibliorbit.gincol.com>: home, privacy policy and support,
 in Spanish, English and French. The App Store listing links to its privacy and support pages.
 
 - `src/`: one layout, `site.json` (routes, contact, the strings of the layout) and every page in
