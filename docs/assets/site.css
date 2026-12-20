@@ -573,6 +573,22 @@ details p {
   }
 }
 
+/* Six languages do not fit beside the name and the sections on a narrow screen: they take a row
+   of their own under them, and nothing runs past the edge. */
+@media (max-width: 760px) {
+  .bar {
+    flex-wrap: wrap;
+    row-gap: 0.45rem;
+  }
+
+  .languages {
+    flex-basis: 100%;
+    justify-content: flex-end;
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
 @media (max-width: 560px) {
   .wordmark span {
     display: none;
