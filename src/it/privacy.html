@@ -1,0 +1,64 @@
+<!--
+title: Informativa sulla privacy · BibliOrbit
+description: Come BibliOrbit tratta i tuoi documenti e cosa riceve un fornitore di IA con il tuo permesso.
+-->
+<article class="doc">
+  <p class="label">Privacy</p>
+  <h1>Informativa sulla privacy</h1>
+  <p class="meta">Ultimo aggiornamento: {{updated}}</p>
+
+  <p class="summary"><strong>BibliOrbit conserva i tuoi documenti e il loro indice sul tuo dispositivo, tranne i contenuti che scegli di inviare a un fornitore di IA per la chat o per un riassunto.</strong> BibliOrbit non ha server né account propri. Non raccogliamo alcun dato su di te. Lettura, indicizzazione e ricerca avvengono sul tuo dispositivo. La tua posizione di lettura e le impostazioni della chat possono sincronizzarsi tramite il tuo iCloud. Decidi tu se inviare contenuti a un fornitore di IA per domande o riassunti.</p>
+
+  <h2>Chi è il titolare del trattamento</h2>
+  <p>BibliOrbit è sviluppato da {{owner}}, in Spagna. Per qualsiasi domanda sulla privacy, scrivi a <a href="mailto:{{contact}}">{{contact}}</a>.</p>
+
+  <h2>I tuoi documenti</h2>
+  <p>BibliOrbit legge i documenti che gli fornisci, quelli che scegli con il selettore di file del sistema e quelli che condividi con l’app, per poterli cercare e mostrarteli. L’estrazione del loro testo, il riconoscimento del testo di foto e scansioni e il calcolo del loro significato per la ricerca avvengono tutti sul tuo dispositivo, con modelli inclusi nell’app.</p>
+  <p>L’indice e ciò che l’app conserva sui tuoi documenti (stato di lettura, punto in cui li hai lasciati, conversazioni) si trovano nello spazio di archiviazione dell’app sul tuo dispositivo; lo stato di lettura e il punto in cui li hai lasciati sono conservati anche nel tuo iCloud (vedi “La tua lettura sugli altri tuoi dispositivi”). Non riceviamo nulla di tutto ciò.</p>
+  <p>Se un documento si trova in iCloud Drive o in un altro servizio di archiviazione di file e non è scaricato, l’app chiede al sistema di scaricarlo per poterlo leggere, e poi libera lo spazio. Il sistema effettua questo download con il tuo account di quel servizio.</p>
+  <p>Se scansioni un foglio con la fotocamera, l’immagine viene elaborata sul tuo dispositivo e salvata come PDF nella cartella che scegli (inizialmente, la cartella di BibliOrbit in File). Le registrazioni audio e video che aggiungi vengono trascritte sul tuo dispositivo, con il riconoscimento vocale di Apple; la prima volta, il sistema può scaricare da Apple il modello vocale di quella lingua, senza inviare le tue registrazioni.</p>
+
+  <h2>La tua lettura sugli altri tuoi dispositivi</h2>
+  <p>Se hai eseguito l’accesso a iCloud, BibliOrbit conserva nel tuo database iCloud privato, con CloudKit di Apple, il punto in cui ti trovi in ogni documento: la pagina e quante ne ha, se lo hai segnato come in lettura, da leggere o letto, e quando lo hai aperto e quando ciò è cambiato. In questo modo gli altri tuoi iPhone, iPad e Mac riprendono da dove avevi lasciato. Ogni documento è identificato da un’impronta calcolata a partire dal suo contenuto, non dal suo nome, e il documento, il suo nome e il suo testo non vengono mai inviati.</p>
+  <p>Questi dati si trovano nel tuo account iCloud, conservati da Apple secondo i propri termini; noi non possiamo leggerli. Puoi disattivare iCloud per BibliOrbit nelle impostazioni di iCloud del tuo dispositivo, ed eliminare ciò che ha conservato dalla gestione dello spazio di archiviazione di iCloud. Se lo elimini, BibliOrbit non lo carica di nuovo: conserva solo ciò che leggi da quel momento in poi, finché iCloud resta attivo per l’app.</p>
+
+  <h2>Microfono e fotocamera</h2>
+  <p>BibliOrbit usa il microfono solo mentre cerchi parlando: la tua voce viene riconosciuta sul tuo dispositivo, con la dettatura di Apple, non lascia mai il dispositivo e non viene registrata, e ciò che viene riconosciuto viene scritto nella ricerca. La fotocamera, solo quando scansioni un foglio. Il sistema ti chiede il permesso la prima volta, e puoi revocarlo quando vuoi nelle impostazioni della privacy del tuo dispositivo (Privacy e sicurezza › Microfono o Fotocamera).</p>
+
+  <h2>Riassunti dei documenti</h2>
+  <p>Il modello di Apple genera il riassunto sul tuo dispositivo. Con Pro puoi anche scegliere un fornitore. Selezionandolo, ne viene richiesto l’elenco dei modelli senza inviare il documento. Solo quando scegli <strong>Invia e riassumi</strong> BibliOrbit invia a quel fornitore tutto il testo che ha estratto dal documento, compresa l’eventuale trascrizione, e gli eventuali riassunti intermedi di cui ha bisogno. Si applicano i termini del fornitore e potresti dover sostenere dei costi.</p>
+  <p>I blocchi completati restano su questo dispositivo, così puoi riprendere. Sono esclusi dai backup. Salvare il riassunto o scartare il risultato cancella questi progressi. Un file Markdown salvato in una cartella nel cloud può sincronizzarsi tra i dispositivi.</p>
+
+  <h2>Domande a un modello di IA</h2>
+  <p>Fare domande ai tuoi documenti è facoltativo. Se configuri un fornitore (OpenAI, Anthropic, Google, OpenRouter o un altro server compatibile), BibliOrbit gli invia, direttamente dal tuo dispositivo e dopo il tuo consenso, la tua domanda insieme a ciò che il modello chiede alla tua biblioteca per rispondere: i nomi e i dettagli dei tuoi documenti (date, autori, luoghi), passaggi del loro testo e, se vi fai riferimento, parti delle tue conversazioni precedenti. Quel fornitore li tratta secondo i propri termini e la propria informativa sulla privacy. Noi non vediamo né riceviamo nulla.</p>
+  <p>Se usi un modello in esecuzione sul tuo computer, come Ollama o LM Studio, i dati vanno a quel computer.</p>
+  <p>Le conversazioni sono conservate solo sul tuo dispositivo: per 90 giorni dopo l’ultima domanda, a meno che tu non scelga un altro periodo (30 giorni, un anno o sempre) o ne contrassegni una da conservare, e puoi eliminarle quando vuoi. Puoi smettere di inviare dati a un fornitore in qualsiasi momento: rimuovilo in BibliOrbit, la sua chiave viene eliminata e, se lo aggiungi di nuovo, ti viene chiesto di nuovo il consenso. Ciò che hai già inviato resta presso il fornitore secondo i suoi termini.</p>
+
+  <h2>Chiavi di accesso</h2>
+  <p>La chiave API del tuo fornitore viene conservata nel tuo Portachiavi iCloud, che Apple protegge con la crittografia end-to-end e che noi non possiamo leggere, così da averla su tutti i tuoi dispositivi senza doverla inserire di nuovo; con Portachiavi iCloud disattivato, resta sul dispositivo in cui l’hai inserita. Viene inviata solo a quel fornitore. I fornitori che aggiungi e il modello che scegli, senza la chiave, passano agli altri tuoi dispositivi tramite il tuo iCloud. Come tutto ciò che è conservato nel portachiavi, il sistema la conserva anche se elimini l’app: per eliminarla, rimuovi il fornitore in BibliOrbit, e sparisce da tutti i tuoi dispositivi.</p>
+
+  <h2>Acquisti</h2>
+  <p>Gli acquisti in-app sono gestiti da Apple. Non riceviamo né i tuoi dati di pagamento né la tua identità.</p>
+
+  <h2>Diagnostica</h2>
+  <p>BibliOrbit non usa strumenti di analisi né tracker. Se nelle impostazioni del tuo dispositivo consenti la condivisione delle analisi con gli sviluppatori, Apple ci trasmette report anonimi sugli arresti anomali. Se provi versioni tramite TestFlight e ci invii feedback o screenshot, riceviamo ciò che ci invii.</p>
+
+  <h2>Cosa non facciamo</h2>
+  <ul>
+    <li>Niente account, niente registrazione, nessun server nostro.</li>
+    <li>Niente pubblicità, nessun tracciamento tra app o siti web, nessuna vendita di dati.</li>
+    <li>Non raccogliamo i tuoi documenti, le tue ricerche né le tue conversazioni.</li>
+  </ul>
+
+  <h2>Se ci scrivi</h2>
+  <p>Le email inviate a <a href="mailto:{{contact}}">{{contact}}</a> passano per il nostro servizio di inoltro (ImprovMX) e arrivano alla nostra casella Gmail (Google); le nostre risposte partono tramite il nostro servizio di invio (Brevo). Usiamo il tuo indirizzo e ciò che ci scrivi solo per risponderti, e li cancelliamo quando non sono più necessari.</p>
+
+  <h2>Questo sito</h2>
+  <p>Questo sito non usa cookie, strumenti di analisi né risorse di terze parti. È ospitato su GitHub Pages, che può registrare il tuo indirizzo IP per motivi di sicurezza, come descritto nella <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">dichiarazione sulla privacy di GitHub</a>.</p>
+
+  <h2>I tuoi diritti</h2>
+  <p>A parte le email che ci invii, non trattiamo alcun dato personale che ti riguardi: ciò che l’app conserva è sul tuo dispositivo e scompare quando elimini l’app, tranne la chiave e i fornitori della chat (vedi “Chiavi di accesso”) e la tua lettura in iCloud, che resta nel tuo account finché non la elimini (vedi “La tua lettura sugli altri tuoi dispositivi”). I backup del tuo dispositivo che esegui, in iCloud o sul tuo computer, includono ciò che l’app conserva, come avviene per le altre app; quei backup li gestisci tu. Puoi chiederci di mostrarti, rettificare o cancellare le tue email scrivendo a <a href="mailto:{{contact}}">{{contact}}</a>, e proporre reclamo all’Agenzia spagnola per la protezione dei dati (<a href="https://www.aepd.es">aepd.es</a>).</p>
+
+  <h2>Modifiche</h2>
+  <p>Se questa informativa cambia, pubblicheremo qui la nuova versione con la sua data.</p>
+</article>
