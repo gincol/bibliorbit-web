@@ -252,6 +252,24 @@ p {
     0 10px 40px rgb(240 170 80 / 0.35);
 }
 
+a.pill {
+  text-decoration: none;
+}
+
+a.pill:hover {
+  color: #2a1a06;
+  filter: brightness(1.08);
+}
+
+.closing .actions {
+  margin: 2rem 0 0.9rem;
+}
+
+.closing .fine {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
 .quiet {
   font: 500 0.85rem/1 var(--mono);
   letter-spacing: 0.1em;
