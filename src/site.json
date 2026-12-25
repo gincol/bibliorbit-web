@@ -2,6 +2,7 @@
   "url": "https://bibliorbit.gincol.com",
   "owner": "Ginés Collado",
   "contact": "bibliorbit@gincol.com",
+  "kit": "https://github.com/gincol/bibliorbit-web/releases/download/press-1.3",
   "updated": {
     "es": "25 de diciembre de 2026",
     "en": "25 December 2026",
@@ -42,6 +43,14 @@
       "de": "/de/support/",
       "it": "/it/supporto/",
       "pt-BR": "/pt-br/suporte/"
+    },
+    "press": {
+      "es": "/prensa/",
+      "en": "/en/press/",
+      "fr": "/fr/presse/",
+      "de": "/de/presse/",
+      "it": "/it/stampa/",
+      "pt-BR": "/pt-br/imprensa/"
     }
   },
   "strings": {
@@ -51,6 +60,7 @@
       "language": "Idioma",
       "nav_privacy": "Privacidad",
       "nav_support": "Soporte",
+      "nav_press": "Prensa",
       "footer_note": "Hecho en España.",
       "trademarks": "Apple, iPhone, iPad, Mac y App Store son marcas de Apple Inc.",
       "foot_label": "Pie de página"
@@ -61,6 +71,7 @@
       "language": "Language",
       "nav_privacy": "Privacy",
       "nav_support": "Support",
+      "nav_press": "Press",
       "footer_note": "Made in Spain.",
       "trademarks": "Apple, iPhone, iPad, Mac and App Store are trademarks of Apple Inc.",
       "foot_label": "Footer"
@@ -71,6 +82,7 @@
       "language": "Langue",
       "nav_privacy": "Confidentialité",
       "nav_support": "Assistance",
+      "nav_press": "Presse",
       "footer_note": "Fait en Espagne.",
       "trademarks": "Apple, iPhone, iPad, Mac et App Store sont des marques d’Apple Inc.",
       "foot_label": "Pied de page"
@@ -81,6 +93,7 @@
       "language": "Sprache",
       "nav_privacy": "Datenschutz",
       "nav_support": "Support",
+      "nav_press": "Presse",
       "footer_note": "Entwickelt in Spanien.",
       "trademarks": "Apple, iPhone, iPad, Mac und App Store sind Marken von Apple Inc.",
       "foot_label": "Fußzeile"
@@ -91,6 +104,7 @@
       "language": "Lingua",
       "nav_privacy": "Privacy",
       "nav_support": "Supporto",
+      "nav_press": "Stampa",
       "footer_note": "Realizzato in Spagna.",
       "trademarks": "Apple, iPhone, iPad, Mac e App Store sono marchi di Apple Inc.",
       "foot_label": "Piè di pagina"
@@ -101,6 +115,7 @@
       "language": "Idioma",
       "nav_privacy": "Privacidade",
       "nav_support": "Suporte",
+      "nav_press": "Imprensa",
       "footer_note": "Feito na Espanha.",
       "trademarks": "Apple, iPhone, iPad, Mac e App Store são marcas comerciais da Apple Inc.",
       "foot_label": "Rodapé"
