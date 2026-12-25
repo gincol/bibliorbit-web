@@ -23,6 +23,7 @@ class Site:
     url: str
     owner: str
     contact: str
+    kit: str
     updated: dict[str, str]
     languages: list[str]
     routes: dict[str, dict[str, str]]
@@ -42,6 +43,7 @@ def load_site() -> Site:
         url=raw["url"],
         owner=raw["owner"],
         contact=raw["contact"],
+        kit=raw["kit"],
         updated=raw["updated"],
         languages=raw["languages"],
         routes=raw["routes"],
@@ -99,6 +101,7 @@ def values_for(site: Site, page_id: str, language: str) -> dict[str, str]:
             "site": site.url,
             "owner": site.owner,
             "contact": site.contact,
+            "kit": site.kit,
             "updated": site.updated[language],
             "canonical": site.url + site.routes[page_id][language],
             "languages": language_links(site, page_id, language),

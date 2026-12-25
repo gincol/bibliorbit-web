@@ -338,6 +338,26 @@ a.pill:hover {
   border-radius: 34px;
 }
 
+.shot video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 34px;
+  border: 1px solid var(--amber-dim);
+  background: var(--night-deep);
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.6),
+    0 40px 120px rgb(0 0 0 / 0.65);
+}
+
+.shot figcaption {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+  font: 500 0.78rem/1.4 var(--mono);
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
 .chips {
   display: flex;
   flex-wrap: wrap;
@@ -399,6 +419,74 @@ a.pill:hover {
   font: 500 0.75rem/1 var(--mono);
   letter-spacing: 0.24em;
   text-transform: uppercase;
+}
+
+/* The press page: its pictures open larger, the wide ones two by two. */
+.strip a,
+.pair a {
+  display: block;
+  text-decoration: none;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 1rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pair img {
+  border-radius: 14px;
+  border: 1px solid var(--amber-dim);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.55);
+}
+
+.pair span {
+  display: block;
+  margin-top: 0.8rem;
+  color: var(--ink-soft);
+  font: 500 0.75rem/1 var(--mono);
+  letter-spacing: 0.24em;
+}
+
+.hero.brief {
+  padding-bottom: clamp(3rem, 9vh, 6rem);
+}
+
+.hero.brief h1 {
+  font-size: clamp(2.6rem, 6.6vw, 4.8rem);
+}
+
+/* Facts, a name and its line. */
+.facts {
+  margin: 2.5rem 0 0;
+}
+
+.facts div {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 0.3rem 2rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--amber-faint);
+}
+
+.facts div:last-child {
+  border-bottom: 1px solid var(--amber-faint);
+}
+
+.facts dt {
+  color: var(--amber);
+  font: 500 0.78rem/1.9 var(--mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.facts dd {
+  margin: 0;
+  color: var(--ink);
 }
 
 /* Glass plates with the lit corners of the stage's panes. */
@@ -576,6 +664,11 @@ details p {
 
   .feature.flip .text {
     order: 0;
+  }
+
+  .pair,
+  .facts div {
+    grid-template-columns: 1fr;
   }
 
   .feature .text {
